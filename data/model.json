@@ -1,6 +1,6 @@
 {
  "version": "v1.0",
- "generated_ist": "2026-12-02 04:25 IST",
+ "generated_ist": "2026-12-03 09:33 IST",
  "data_month": "2026-10",
  "next_data_expected": "2026-12-07 to 2026-12-15 (GJEPC report for 2026-11)",
  "signature": {
@@ -221,13 +221,13 @@
     }
    ],
    "retail_check": {
-    "n": 10,
-    "hit_rate": 70.0,
+    "n": 11,
+    "hit_rate": 63.6,
     "by_call": {
      "wait": {
-      "n": 10,
-      "hit_rate": 70.0,
-      "opposite_hit_rate": 30.0
+      "n": 11,
+      "hit_rate": 63.6,
+      "opposite_hit_rate": 36.4
      }
     }
    }
@@ -274,8 +274,8 @@
     }
    ],
    "retail_check": {
-    "n": 4,
-    "hit_rate": 50.0,
+    "n": 5,
+    "hit_rate": 60.0,
     "by_call": {
      "wait": {
       "n": 1,
@@ -283,9 +283,9 @@
       "opposite_hit_rate": 0.0
      },
      "stock up": {
-      "n": 3,
-      "hit_rate": 33.3,
-      "opposite_hit_rate": 66.7
+      "n": 4,
+      "hit_rate": 50.0,
+      "opposite_hit_rate": 50.0
      }
     }
    }
@@ -376,9 +376,9 @@
    "2026-08",
    "2026-10"
   ],
-  "retail_1m_pct": 2.17,
-  "retail_3m_pct": -11.66,
-  "retail_since_start_pct": -40.86,
+  "retail_1m_pct": 2.16,
+  "retail_3m_pct": -11.67,
+  "retail_since_start_pct": -34.98,
   "retail_start": "2025-12"
  }
 }
