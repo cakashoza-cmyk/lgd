@@ -1,6 +1,6 @@
 {
  "version": "v1.0",
- "generated_ist": "2026-12-05 19:03 IST",
+ "generated_ist": "2026-12-06 19:16 IST",
  "data_month": "2026-10",
  "next_data_expected": "2026-12-07 to 2026-12-15 (GJEPC report for 2026-11)",
  "signature": {
@@ -357,7 +357,11 @@
    "demand:wait": false
   },
   "data_too_thin": true,
-  "news_flag": null,
+  "news_flag": {
+   "date": "2026-12-06",
+   "title": "Lab-Grown Diamond Prices Fall 96% Since 2020 - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm9Sd0J4aWFiMDJOTExMSmtoWUUtTzJGaGhYNmpRY0Fjb2laaGdaWVVYOGF6RHJRV2tESTlESUFrRzlfWWJBRUlvNW5Fb01EdHl1emxPWUlfOG94SVUtb3NIMXNBcURQQ296bHhTSlRzNEExQ3B5cHNEQnd3M2RhaTRuODNZQQ?oc=5"
+  },
   "softened": null
  },
  "lessons": [
