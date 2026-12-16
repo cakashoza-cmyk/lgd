@@ -1,8 +1,8 @@
 {
- "version": "v1.0",
- "generated_ist": "2026-12-16 06:05 IST",
- "data_month": "2026-10",
- "next_data_expected": "2026-12-07 to 2026-12-15 (GJEPC report for 2026-11)",
+ "version": "v1.1",
+ "generated_ist": "2026-12-16 10:38 IST",
+ "data_month": "2026-11",
+ "next_data_expected": "2027-01-07 to 2027-01-15 (GJEPC report for 2026-12)",
  "signature": {
   "mask": [
    1,
@@ -11,7 +11,7 @@
    0
   ],
   "weights": [
-   -0.3266,
+   -0.3457,
    0.0,
    0.0,
    0.0
@@ -28,6 +28,11 @@
    "version": "v1.0",
    "date": "2026-11-20",
    "change": "First version: monthly LGD call from GJEPC data; all model weights start at 0."
+  },
+  {
+   "version": "v1.1",
+   "date": "2026-12-16",
+   "change": "Re-fit on data to 2026-11: weights [-0.3457, 0.0, 0.0, 0.0], gate kept: momentum, active rules none."
   }
  ],
  "rules": {
@@ -45,7 +50,7 @@
    "rupee"
   ],
   "weights": [
-   -0.3266,
+   -0.3457,
    0.0,
    0.0,
    0.0
@@ -58,104 +63,104 @@
   ],
   "gate_reason": "kept: momentum",
   "backtest": {
-   "n": 30,
+   "n": 31,
    "start": "2023-06",
-   "end": "2026-09",
-   "mae_pct": 15.29,
-   "naive_mae_pct": 15.69,
-   "hit_rate": 40.0,
-   "naive_hit_rate": 13.3
+   "end": "2026-10",
+   "mae_pct": 16.55,
+   "naive_mae_pct": 17.06,
+   "hit_rate": 38.7,
+   "naive_hit_rate": 12.9
   },
   "naive": {
-   "n": 30,
+   "n": 31,
    "start": "2023-06",
-   "end": "2026-09",
-   "mae_pct": 15.69,
-   "naive_mae_pct": 15.69,
-   "hit_rate": 13.3,
-   "naive_hit_rate": 13.3
+   "end": "2026-10",
+   "mae_pct": 17.06,
+   "naive_mae_pct": 17.06,
+   "hit_rate": 12.9,
+   "naive_hit_rate": 12.9
   },
   "single": {
    "momentum": {
-    "n": 30,
+    "n": 31,
     "start": "2023-06",
-    "end": "2026-09",
-    "mae_pct": 15.29,
-    "naive_mae_pct": 15.69,
-    "hit_rate": 40.0,
-    "naive_hit_rate": 13.3
+    "end": "2026-10",
+    "mae_pct": 16.55,
+    "naive_mae_pct": 17.06,
+    "hit_rate": 38.7,
+    "naive_hit_rate": 12.9
    },
    "yoy3": {
-    "n": 30,
+    "n": 31,
     "start": "2023-06",
-    "end": "2026-09",
-    "mae_pct": 15.75,
-    "naive_mae_pct": 15.69,
-    "hit_rate": 13.3,
-    "naive_hit_rate": 13.3
+    "end": "2026-10",
+    "mae_pct": 17.14,
+    "naive_mae_pct": 17.06,
+    "hit_rate": 12.9,
+    "naive_hit_rate": 12.9
    },
    "us_cpi": {
-    "n": 30,
+    "n": 31,
     "start": "2023-06",
-    "end": "2026-09",
-    "mae_pct": 16.1,
-    "naive_mae_pct": 15.69,
-    "hit_rate": 13.3,
-    "naive_hit_rate": 13.3
+    "end": "2026-10",
+    "mae_pct": 17.46,
+    "naive_mae_pct": 17.06,
+    "hit_rate": 12.9,
+    "naive_hit_rate": 12.9
    },
    "rupee": {
-    "n": 30,
+    "n": 31,
     "start": "2023-06",
-    "end": "2026-09",
-    "mae_pct": 17.28,
-    "naive_mae_pct": 15.69,
-    "hit_rate": 3.3,
-    "naive_hit_rate": 13.3
+    "end": "2026-10",
+    "mae_pct": 18.6,
+    "naive_mae_pct": 17.06,
+    "hit_rate": 3.2,
+    "naive_hit_rate": 12.9
    }
   },
   "ungated": {
-   "n": 30,
+   "n": 31,
    "start": "2023-06",
-   "end": "2026-09",
-   "mae_pct": 16.49,
-   "naive_mae_pct": 15.69,
-   "hit_rate": 33.3,
-   "naive_hit_rate": 13.3
+   "end": "2026-10",
+   "mae_pct": 17.75,
+   "naive_mae_pct": 17.06,
+   "hit_rate": 32.3,
+   "naive_hit_rate": 12.9
   },
-  "n_fit": 54,
+  "n_fit": 55,
   "features_now": {
-   "momentum": 11.84,
-   "yoy3": 49.41,
-   "us_cpi": -0.22,
-   "rupee": 0.06
+   "momentum": -58.34,
+   "yoy3": 50.73,
+   "us_cpi": -0.01,
+   "rupee": -2.04
   },
-  "pred_pct": -3.87,
-  "pred_usd_mn": 164.0,
-  "last_usd_mn": 170.46,
+  "pred_pct": 20.17,
+  "pred_usd_mn": 116.37,
+  "last_usd_mn": 95.12,
   "model_has_edge": true
  },
  "ppc": {
   "target": "next month's LGD export price per carat (GJEPC)",
-  "pairs": 10,
+  "pairs": 11,
   "weights": [
    0,
    0,
    0,
    0
   ],
-  "reason": "only 10 month-to-month pairs exist (carats are published only since Sep 2025); a model needs at least 24. Forecast = no change.",
-  "last": 62.3,
-  "pred": 62.3
+  "reason": "only 11 month-to-month pairs exist (carats are published only since Sep 2025); a model needs at least 24. Forecast = no change.",
+  "last": 67.8,
+  "pred": 67.8
  },
  "rules_backtest": {
   "price": {
-   "n": 10,
-   "hit_rate": 50.0,
+   "n": 11,
+   "hit_rate": 45.5,
    "by_call": {
     "wait": {
-     "n": 10,
-     "hit_rate": 50.0,
-     "opposite_hit_rate": 50.0
+     "n": 11,
+     "hit_rate": 45.5,
+     "opposite_hit_rate": 54.5
     }
    },
    "signals": [
@@ -218,6 +223,12 @@
      "call": "wait",
      "next_ppc_move_pct": -11.42,
      "right": true
+    },
+    {
+     "month": "2026-10",
+     "call": "wait",
+     "next_ppc_move_pct": 8.83,
+     "right": false
     }
    ],
    "retail_check": {
@@ -233,8 +244,8 @@
    }
   },
   "demand": {
-   "n": 4,
-   "hit_rate": 25.0,
+   "n": 5,
+   "hit_rate": 40.0,
    "by_call": {
     "wait": {
      "n": 1,
@@ -242,9 +253,9 @@
      "opposite_hit_rate": 100.0
     },
     "stock up": {
-     "n": 3,
-     "hit_rate": 33.3,
-     "opposite_hit_rate": 66.7
+     "n": 4,
+     "hit_rate": 50.0,
+     "opposite_hit_rate": 50.0
     }
    },
    "signals": [
@@ -271,6 +282,12 @@
      "call": "stock up",
      "next_ppc_move_pct": -11.42,
      "right": false
+    },
+    {
+     "month": "2026-10",
+     "call": "stock up",
+     "next_ppc_move_pct": 8.83,
+     "right": true
     }
    ],
    "retail_check": {
@@ -337,19 +354,23 @@
    {
     "month": "2026-09",
     "next_ppc_move_pct": -11.42
+   },
+   {
+    "month": "2026-10",
+    "next_ppc_move_pct": 8.83
    }
   ],
-  "n_outcomes": 10,
-  "base_up": 50.0,
-  "base_down": 50.0
+  "n_outcomes": 11,
+  "base_up": 54.5,
+  "base_down": 45.5
  },
  "decision": {
   "call": "buy part",
   "raw_call": "buy part",
   "rule_price": "wait",
   "rule_demand": "stock up",
-  "price_yoy_pct": -6.72,
-  "demand3_pct": 49.41,
+  "price_yoy_pct": -7.09,
+  "demand3_pct": 50.73,
   "rules_active": {
    "price:stock up": false,
    "price:wait": false,
@@ -361,23 +382,23 @@
   "softened": null
  },
  "lessons": [
-  "Export-value forecast back-test (2023-06 to 2026-09, 30 months): average error 15.29% vs 15.69% for 'no change'. All four variables together: error 16.49%. Gate: kept: momentum.",
-  "Price per carat: only 10 month-to-month pairs exist (carats are published only since Sep 2025); a model needs at least 24. Forecast = no change.",
-  "Back-test of the price rule (5.0%): 10 scored signals, right 50.0% (wait: 50.0% of 10, opposite 50.0%). A side needs at least 12 signals and to beat the opposite action before it can drive the call.",
-  "Back-test of the demand rule (15.0%): 4 scored signals, right 25.0% (wait: 0.0% of 1, opposite 100.0%, stock up: 33.3% of 3, opposite 66.7%). A side needs at least 12 signals and to beat the opposite action before it can drive the call.",
+  "Export-value forecast back-test (2023-06 to 2026-10, 31 months): average error 16.55% vs 17.06% for 'no change'. All four variables together: error 17.75%. Gate: kept: momentum.",
+  "Price per carat: only 11 month-to-month pairs exist (carats are published only since Sep 2025); a model needs at least 24. Forecast = no change.",
+  "Back-test of the price rule (5.0%): 11 scored signals, right 45.5% (wait: 45.5% of 11, opposite 54.5%). A side needs at least 12 signals and to beat the opposite action before it can drive the call.",
+  "Back-test of the demand rule (15.0%): 5 scored signals, right 40.0% (wait: 0.0% of 1, opposite 100.0%, stock up: 50.0% of 4, opposite 50.0%). A side needs at least 12 signals and to beat the opposite action before it can drive the call.",
   "Rule sides used for this month's call: none.",
   "DATA TOO THIN: no rule has earned trust yet, so the call stays 'buy part' (buy only for confirmed orders) whatever the rules say. It will change only after enough months are scored.",
-  "Live track record: 0 predictions scored so far. Learning: too few to judge."
+  "Live track record: 3 predictions scored so far. Learning: too few to judge."
  ],
  "gauges": {
-  "price_yoy_pct": -6.72,
-  "demand3_pct": 49.41,
+  "price_yoy_pct": -7.09,
+  "demand3_pct": 50.73,
   "months": [
-   "2026-08",
-   "2026-10"
+   "2026-09",
+   "2026-11"
   ],
-  "retail_1m_pct": 2.16,
-  "retail_3m_pct": -11.67,
+  "retail_1m_pct": 9.99,
+  "retail_3m_pct": 9.32,
   "retail_since_start_pct": -34.98,
   "retail_start": "2025-12"
  }

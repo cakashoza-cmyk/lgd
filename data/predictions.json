@@ -16,7 +16,11 @@
 "data_month": "2026-10",
 "target_month": "2026-11",
 "model_version": "v1.0",
-"scored": false
+"scored": true,
+"realised": 95.12,
+"error_pct": 72.41,
+"naive_error_pct": 79.21,
+"scored_on": "2026-12-16"
 },
 {
 "id": "2026-10-ppc",
@@ -27,7 +31,10 @@
 "data_month": "2026-10",
 "target_month": "2026-11",
 "model_version": "v1.0",
-"scored": false
+"scored": true,
+"realised": 67.8,
+"error_pct": -8.11,
+"scored_on": "2026-12-16"
 },
 {
 "id": "2026-10-call",
@@ -57,6 +64,69 @@
 "data_month": "2026-10",
 "target_month": "2026-11",
 "model_version": "v1.0",
+"scored": true,
+"realised": 67.8,
+"realised_move_pct": 8.83,
+"hit": false,
+"scored_on": "2026-12-16"
+},
+{
+"id": "2026-11-value",
+"kind": "value",
+"pred": 116.37,
+"naive": 95.12,
+"pred_pct": 20.17,
+"weights": [
+-0.3457,
+0.0,
+0.0,
+0.0
+],
+"made_on": "2026-12-16",
+"data_month": "2026-11",
+"target_month": "2026-12",
+"model_version": "v1.1",
+"scored": false
+},
+{
+"id": "2026-11-ppc",
+"kind": "ppc",
+"pred": 67.8,
+"basis": "no change (model has no weight)",
+"made_on": "2026-12-16",
+"data_month": "2026-11",
+"target_month": "2026-12",
+"model_version": "v1.1",
+"scored": false
+},
+{
+"id": "2026-11-call",
+"kind": "call",
+"call": "buy part",
+"raw_call": "buy part",
+"rule_price": "wait",
+"rule_demand": "stock up",
+"rules_active": {
+"price:stock up": false,
+"price:wait": false,
+"demand:stock up": false,
+"demand:wait": false
+},
+"data_too_thin": true,
+"softened": null,
+"inputs": {
+"usd_per_ct": 67.8,
+"price_yoy_pct": -7.09,
+"demand3_pct": 50.73,
+"rules": {
+"price_pct": 5.0,
+"demand_pct": 15.0
+}
+},
+"made_on": "2026-12-16",
+"data_month": "2026-11",
+"target_month": "2026-12",
+"model_version": "v1.1",
 "scored": false
 }
 ]

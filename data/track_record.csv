@@ -1,4 +1,7 @@
 id,kind,made_on,data_month,target_month,model_version,call,pred,naive,scored,realised,error_pct,naive_error_pct,realised_move_pct,hit
-2026-10-value,value,2026-11-20,2026-10,2026-11,v1.0,,164.0,170.46,False,,,,,
-2026-10-ppc,ppc,2026-11-20,2026-10,2026-11,v1.0,,62.3,,False,,,,,
-2026-10-call,call,2026-11-20,2026-10,2026-11,v1.0,buy part,,,False,,,,,
+2026-10-value,value,2026-11-20,2026-10,2026-11,v1.0,,164.0,170.46,True,95.12,72.41,79.21,,
+2026-10-ppc,ppc,2026-11-20,2026-10,2026-11,v1.0,,62.3,,True,67.8,-8.11,,,
+2026-10-call,call,2026-11-20,2026-10,2026-11,v1.0,buy part,,,True,67.8,,,8.83,False
+2026-11-value,value,2026-12-16,2026-11,2026-12,v1.1,,116.37,95.12,False,,,,,
+2026-11-ppc,ppc,2026-12-16,2026-11,2026-12,v1.1,,67.8,,False,,,,,
+2026-11-call,call,2026-12-16,2026-11,2026-12,v1.1,buy part,,,False,,,,,

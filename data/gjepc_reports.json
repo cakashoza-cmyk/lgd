@@ -630,6 +630,19 @@
 "ytd_usd_mn": 258.5,
 "ytd_usd_mn_prev": 319.7
 },
+"inbox/GJEPC_Exports_November_2026.pdf": {
+"month": "2026-11",
+"month_usd_mn": 95.12,
+"month_usd_mn_prev": 74.88,
+"report_date": "2026-12-11",
+"ytd_from": "2026-04",
+"ytd_lakh_ct": 143.16,
+"ytd_lakh_ct_prev": 105.5,
+"ytd_usd_mn": 950.89,
+"ytd_usd_mn_prev": 754.26,
+"ytd_usd_per_ct": 66.42,
+"ytd_usd_per_ct_prev": 71.49
+},
 "inbox/GJEPC_Exports_October_2026.pdf": {
 "month": "2026-10",
 "month_usd_mn": 170.46,
