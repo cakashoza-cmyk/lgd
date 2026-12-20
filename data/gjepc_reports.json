@@ -367,6 +367,19 @@
 "ytd_usd_per_ct": 67.32,
 "ytd_usd_per_ct_prev": 72.71
 },
+"admin/StatisticsExport/379888866_Gem_and_Jewellery_Exports-Imports_--Master_Report_for_the_Month_of_November_2026_exp.pdf": {
+"month": "2026-11",
+"month_usd_mn": 95.12,
+"month_usd_mn_prev": 74.88,
+"report_date": "2026-12-11",
+"ytd_from": "2026-04",
+"ytd_lakh_ct": 143.16,
+"ytd_lakh_ct_prev": 105.5,
+"ytd_usd_mn": 950.89,
+"ytd_usd_mn_prev": 754.26,
+"ytd_usd_per_ct": 66.42,
+"ytd_usd_per_ct_prev": 71.49
+},
 "admin/StatisticsExport/382049439_Gem_and_Jewellery_Exports-Imports_--Master_Report_for_the_Month_of_March_2023.pdf": {
 "month": "2023-03",
 "report_date": "2023-04-06",
